@@ -1,0 +1,8 @@
+pandas
+numpy
+statsmodels
+pmdarima
+yfinance
+matplotlib
+seaborn
+scikit-learn
